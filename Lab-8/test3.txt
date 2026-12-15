@@ -1,0 +1,4 @@
+while (i)
+  i = i-1;
+j = 0;
+do { j = j+1; } while (j-10);
