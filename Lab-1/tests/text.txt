@@ -1,0 +1,5 @@
+Compiler construction is the study of translating programs.
+A lexical analyzer breaks the input into tokens.
+Flex generates a scanner from regular expressions.
+
+Each rule pairs a pattern with an action written in C.
