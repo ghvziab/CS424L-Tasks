@@ -1,0 +1,15 @@
+bool flag;
+int b;
+int c;
+float a;
+flag = true;
+b = 2;
+c = 3;
+a = 5;
+b = flag;
+if(flag)
+b = 1;
+if(b)
+a = a+1;
+if(a<b && b<c)
+c = c+1;
